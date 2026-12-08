@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+build/
+DerivedData/
+Payload/
+*.ipa
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Swift Package / dependencies
+.swiftpm/
+
+# backups
+*.bak
